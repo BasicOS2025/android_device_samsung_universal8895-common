@@ -15,3 +15,6 @@ ro.bpf.kver_override=5.4.300
 
 # Incremental FS
 ro.incremental.enable=true
+
+# Experimental FUSE BPF fallback; not a global eBPF disable
+persist.sys.fuse.bpf.override=false

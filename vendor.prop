@@ -15,3 +15,7 @@ ro.bpf.kver_override=5.4.300
 
 # Incremental FS
 ro.incremental.enable=true
+
+# Experimental legacy boot: FUSE fallback; PHH property requires consumer verification
+persist.sys.fuse.bpf.override=false
+persist.sys.phh.bpf=false
